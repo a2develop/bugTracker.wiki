@@ -8,6 +8,8 @@
    [459](https://github.com/a2develop/bugTracker/issues/459)
 6. В форме обратной связи продублирована контактная информация
    [450](https://github.com/a2develop/bugTracker/issues/450)
+7. Разрешено выделение текста в информационных панелях контрагентов, объектов учета и договоров
+   [454](https://github.com/a2develop/bugTracker/issues/454).
 
 
 ### 27.08.2018
