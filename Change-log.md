@@ -3,6 +3,8 @@
 2. Исправлена ошибка дубликатов ЕДРПОУ/ИНН [408](https://github.com/a2develop/bugTracker/issues/408)
 3. Теперь пока выполняется один запрос, другой работать не будет. Как следствие - дубликаты документов и прочая
 [393](https://github.com/a2develop/bugTracker/issues/393)
+4. Плашка Баланс на главной - теперь при положительном балансе будет зеленой
+[389](https://github.com/a2develop/bugTracker/issues/389)
 
 ### 06.09.2018
 1. Декларация НДС. Сделано заполнение. [300](https://github.com/a2develop/bugTracker/issues/300).
