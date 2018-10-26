@@ -1,6 +1,6 @@
 ### 26.10.2018
 1. Исправлено проведение операции "Безоплатне одержання запасів" для случая когда "моя фирма" - ФОП. [621](https://github.com/a2develop/bugTracker/issues/621).
-2. В печатной форме "Акт виконаних робіт" исправленна печать длинного адреса. [622](https://github.com/a2develop/bugTracker/issues/622).
+2. В печатной форме "Акт виконаних робіт" исправлена печать длинного адреса. [622](https://github.com/a2develop/bugTracker/issues/622).
 3. В свойства объекта учета добавлены подсказки. [619](https://github.com/a2develop/bugTracker/issues/619).
 4. В список видов объектов учета добавлен вид "МШП". [624](https://github.com/a2develop/bugTracker/issues/624).
 
