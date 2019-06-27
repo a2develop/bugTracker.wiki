@@ -1,3 +1,6 @@
+### 27.06.2019
+1. (АТ) Длина наименования объекта учета увеличена до 1000 символов. [971](https://github.com/a2develop/bugTracker/issues/971).
+
 ### 26.06.2019
 1. (АТ) В операциях "Оплата покупця", "Повернення коштів покупцю" теперь можно выбирать контрагента с типом "Інше". [970](https://github.com/a2develop/bugTracker/issues/970).
 2. (АТ) Добавлена операция "Придбання послуг в інших дебіторів". [653](https://github.com/a2develop/bugTracker/issues/653), [972](https://github.com/a2develop/bugTracker/issues/972).
