@@ -1,10 +1,10 @@
 ### 23.09.2020
-1. Реализовано [1418](https://github.com/a2develop/bugTracker/issues/1418).
-2. Бухгалтерія. Платежі. Добавлена операция "Страховий платіж" (дт 654 - кт 311).
+1. (ГТ) Реализовано [1418](https://github.com/a2develop/bugTracker/issues/1418).
+2. (ГТ) Бухгалтерія. Платежі. Добавлена операция "Страховий платіж" (дт 654 - кт 311).
  
 ### 22.09.2020
-1. Реализовано [1406](https://github.com/a2develop/bugTracker/issues/1406).
-2. Реализовано [1407](https://github.com/a2develop/bugTracker/issues/1407).
+1. (ГТ) Реализовано [1406](https://github.com/a2develop/bugTracker/issues/1406).
+2. (ГТ) Реализовано [1407](https://github.com/a2develop/bugTracker/issues/1407).
 
 ### 16.09.2020
 1. (ГТ) Бухгалтерія. Нарахування податків. Реализовано. [1430](https://github.com/a2develop/bugTracker/issues/1430).
