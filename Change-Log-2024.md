@@ -1,7 +1,7 @@
 ### 23.02.2024
 1. Бухгалтерія. Платежі. Змінена назва документа Платіжне доручення на Платіжна інструкція. [1761](https://github.com/a2develop/bugTracker/issues/1761).
 2. Продажі. Інвойс. Додано можливість обирати валютний рахунок. [1760](https://github.com/a2develop/bugTracker/issues/1760).
-3. Бухгалтерія. Довідники. Банки. Відкореговано довідник банків. [1759](https://github.com/a2develop/bugTracker/issues/1759). 
+3. Бухгалтерія. Довідники. Банки. Відкориговано довідник банків. [1759](https://github.com/a2develop/bugTracker/issues/1759). 
 4. Персонал. Зарплата. Реалізовані побажання користувачів 1, 2, 3, 5. [1758](https://github.com/a2develop/bugTracker/issues/1758). 
 5. Звітність. Додаток ГД до Звіту неприбутковоїорганізації. [1753](https://github.com/a2develop/bugTracker/issues/1753).
 6. Акт виконаних робіт (наданих послуг). На друковану форму додано підставу. [1752](https://github.com/a2develop/bugTracker/issues/1752).
